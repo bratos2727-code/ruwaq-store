@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رُواق | RUWAQ — أزياء عصرية بخامات طبيعية</title>
+  <meta name="description" content="متجر رُواق للأزياء العصرية — تشكيلة مختارة من الملابس الرجالية والنسائية والإكسسوارات بخامات طبيعية وجودة عالية مع توصيل لجميع محافظات العراق والدفع عند الاستلام." />
+  <meta name="theme-color" content="#1e1b18" />
+  <meta property="og:title" content="رُواق | RUWAQ — أزياء عصرية بخامات طبيعية" />
+  <meta property="og:description" content="تشكيلة مختارة من الملابس الرجالية والنسائية والإكسسوارات بخامات طبيعية وجودة عالية مع توصيل لجميع محافظات العراق والدفع عند الاستلام." />
+  <meta property="og:image" content="images/hero.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- شريط الإعلانات العلوي -->
+  <div class="announcement-bar" role="region" aria-label="إعلان الشحن">
+    <p>توصيل مجاني لجميع محافظات العراق للطلبات فوق 75,000 د.ع &nbsp;•&nbsp; الدفع عند الاستلام &nbsp;•&nbsp; كود خصم 10%: <strong>RUWAQ10</strong></p>
+  </div>
+
+  <!-- الهيدر الرئيسي -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-start">
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <a href="#top" class="brand" aria-label="رُواق - الصفحة الرئيسية">
+          <span class="brand-ar">رُواق</span>
+          <span class="brand-en">RUWAQ</span>
+        </a>
+      </div>
+
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#catalog" class="nav-link active" data-nav-cat="all">الكل</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="men">رجالي</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="women">نسائي</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="unisex">للجنسين</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="accessories">إكسسوارات</a>
+        <a href="#editorial" class="nav-link">عن الخامات</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-toggle-btn" aria-label="البحث عن منتج" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn badge-btn" id="wishlist-btn" aria-label="المفضلة">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5s-7-4.5-9-9a5 5 0 019-5 5 5 0 019 5c-2 4.5-9 9-9 9z"/></svg>
+          <span class="count-badge" id="wishlist-count" hidden>0</span>
+        </button>
+        <button class="icon-btn badge-btn" id="cart-btn" aria-label="سلة التسوق">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+          <span class="count-badge" id="cart-count" hidden>0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- شريط البحث المنسدل -->
+    <div class="search-panel" id="search-panel" hidden>
+      <div class="container search-panel-inner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="search-input" placeholder="ابحث عن قميص كتان، معطف، هودي، حقيبة..." aria-label="ابحث في المنتجات" />
+        <button class="icon-btn" id="search-close-btn" aria-label="إغلاق البحث">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- الغلاف الرئيسي -->
+    <section class="hero" aria-label="التشكيلة الموسمية الجديدة">
+      <div class="hero-media">
+        <img src="images/hero.jpg" alt="تشكيلة رُواق الجديدة بألوان ترابية وخامات طبيعية" class="hero-img" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="hero-kicker">مجموعة ربيع وخريف 2027</p>
+        <h1 class="hero-title">بساطة الخياطة،<br />أناقة كل يوم</h1>
+        <p class="hero-subtitle">قطع يومية مصممة بعناية من الكتان الطبيعي والقطن الفاخر بألوان هادئة تناسب جميع الإطلالات.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">تسوق التشكيلة</a>
+          <a href="#editorial" class="btn btn-outline">اكتشف الخامات</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط المميزات -->
+    <section class="values-strip" aria-label="مميزات المتجر">
+      <div class="container values-grid">
+        <div class="value-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          <div>
+            <strong>توصيل لجميع المحافظات</strong>
+            <span>خلال 24–72 ساعة عمل</span>
+          </div>
+        </div>
+        <div class="value-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></svg>
+          <div>
+            <strong>الدفع عند الاستلام</strong>
+            <span>فحص الطلب قبل الدفع</span>
+          </div>
+        </div>
+        <div class="value-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12a8 8 0 0114-5l2 2M20 12a8 8 0 01-14 5l-2-2"/><path d="M20 4v5h-5M4 20v-5h5"/></svg>
+          <div>
+            <strong>استبدال سهل ومجاني</strong>
+            <span>خلال 14 يوماً من الاستلام</span>
+          </div>
+        </div>
+        <div class="value-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c4.5 2 7 6 7 11 0 3.5-2.8 6.5-7 7-4.2-.5-7-3.5-7-7 0-5 2.5-9 7-11z"/><path d="M12 3v18"/></svg>
+          <div>
+            <strong>خامات طبيعية مختارة</strong>
+            <span>كتان وقطن مصرح بالتهوية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الكتالوج والمنتجات -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">التشكيلة المختارة</p>
+            <h2 class="section-title" id="catalog-heading">جميع القطع</h2>
+          </div>
+          <p class="result-count" id="result-count">عرض 6 منتجات</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="category-tabs" role="tablist" aria-label="تصفية حسب القسم">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-cat="all">الكل</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-cat="men">رجالي</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-cat="women">نسائي</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-cat="unisex">للجنسين</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-cat="accessories">إكسسوارات</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-cat="wishlist">المفضلة</button>
+          </div>
+
+          <div class="sort-wrap">
+            <label for="sort-select" class="sr-only">ترتيب المنتجات</label>
+            <select id="sort-select" class="sort-select">
+              <option value="featured">ترتيب: المميز</option>
+              <option value="price-asc">السعر: من الأقل للأعلى</option>
+              <option value="price-desc">السعر: من الأعلى للأقل</option>
+              <option value="newest">الأحدث وصولاً</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p id="empty-message">لا توجد منتجات تطابق بحثك حالياً.</p>
+          <button class="btn btn-outline-dark" id="reset-filters-btn">عرض جميع المنتجات</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الخامات والقصة -->
+    <section class="editorial-section" id="editorial">
+      <div class="container editorial-grid">
+        <div class="editorial-image-wrap">
+          <img src="images/tote.jpg" alt="حقيبة جلد طبيعي ووشاح حرير على حجر الترافرتين" loading="lazy" />
+        </div>
+        <div class="editorial-copy">
+          <p class="section-kicker">فلسفة رُواق</p>
+          <h2 class="section-title">قطع تدوم مواسم،<br />لا أياماً معدودة</h2>
+          <p class="editorial-text">
+            نختار أقمشة طبيعية تتنفس مع الأجواء الدافئة وتحافظ على قوامها مع الاستخدام المتكرر. كل قصة مصممة بعناية لتمنحك حرية الحركة وتنسجم بسهولة مع خزانة ملابسك اليومية والرسمية.
+          </p>
+          <ul class="editorial-list">
+            <li>كتان أوروبي مغسول مسبقاً لملمس ناعم وانكماش أقل</li>
+            <li>قطن ثقيل محبوك بدقة (420 غ/م²) في قطع الهودي والأوفرشيرت</li>
+            <li>تشطيبات نظيفة وأزرار طبيعية تدوم طويلاً</li>
+          </ul>
+          <button class="btn btn-primary" id="editorial-cta-btn">تسوق الأساسيات</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم النشرة البريدية -->
+    <section class="newsletter-section" aria-label="الاشتراك في النشرة البريدية">
+      <div class="container newsletter-inner">
+        <div>
+          <h2 class="newsletter-title">كن أول من يطّلع على الإصدارات الجديدة</h2>
+          <p class="newsletter-desc">اشترك لتحصل على عروض الإطلاق وتذكير بتوفر المقاسات دون إزعاج.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">البريد الإلكتروني</label>
+          <input type="email" id="newsletter-email" placeholder="بريدك الإلكتروني" required />
+          <button type="submit" class="btn btn-primary">اشتراك</button>
+        </form>
+        <p class="newsletter-status" id="newsletter-status" role="status" hidden></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="brand">
+          <span class="brand-ar">رُواق</span>
+          <span class="brand-en">RUWAQ</span>
+        </div>
+        <p class="footer-about">متجر أزياء معاصرة يركز على البساطة وجودة الخامات الطبيعية بألوان دافئة وتصاميم خالدة.</p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">التسوق</h3>
+        <ul class="footer-links">
+          <li><a href="#catalog" data-nav-cat="men">ملابس رجالية</a></li>
+          <li><a href="#catalog" data-nav-cat="women">ملابس نسائية</a></li>
+          <li><a href="#catalog" data-nav-cat="unisex">قطع للجنسين</a></li>
+          <li><a href="#catalog" data-nav-cat="accessories">الحقائب والإكسسوارات</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">خدمة العملاء</h3>
+        <ul class="footer-links">
+          <li><span>الشحن والتوصيل: 24–72 ساعة</span></li>
+          <li><span>الاستبدال والاسترجاع: 14 يوماً</span></li>
+          <li><span>الدفع: نقداً عند الاستلام</span></li>
+          <li><span>ساعات العمل: 10 ص – 10 م</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">تواصل معنا</h3>
+        <ul class="footer-links">
+          <li><span>بغداد — المنصور</span></li>
+          <li><span dir="ltr">+964 770 000 0000</span></li>
+          <li><span>hello@ruwaq-store.iq</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2027 رُواق (RUWAQ). جميع الحقوق محفوظة.</p>
+      <p>نموذج واجهة متجر تفاعلية جاهز للتخصيص والربط مع بوابات الدفع والشحن.</p>
+    </div>
+  </footer>
+
+  <!-- خلفية شفافة للنوافذ الجانبية -->
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- نافذة معاينة المنتج السريعة -->
+  <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button class="icon-btn modal-close" id="modal-close-btn" aria-label="إغلاق النافذة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-info">
+          <p class="modal-cat" id="modal-cat"></p>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-price" id="modal-price"></p>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <div class="option-group">
+            <div class="option-label">اللون: <strong id="modal-color-name"></strong></div>
+            <div class="swatch-row" id="modal-swatches"></div>
+          </div>
+
+          <div class="option-group">
+            <div class="option-label-row">
+              <div class="option-label">المقاس: <strong id="modal-size-name"></strong></div>
+              <button type="button" class="text-link-btn" id="open-size-guide-btn">دليل المقاسات</button>
+            </div>
+            <div class="size-row" id="modal-sizes"></div>
+          </div>
+
+          <div class="modal-meta">
+            <span id="modal-fabric"></span>
+            <span id="modal-care"></span>
+          </div>
+
+          <div class="modal-actions">
+            <div class="qty-control" aria-label="الكمية">
+              <button type="button" id="modal-qty-dec" aria-label="تقليل الكمية">−</button>
+              <span id="modal-qty-val">1</span>
+              <button type="button" id="modal-qty-inc" aria-label="زيادة الكمية">+</button>
+            </div>
+            <button type="button" class="btn btn-primary modal-add-btn" id="modal-add-btn">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- درج سلة التسوق -->
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="cart-drawer-title">سلة التسوق <span class="drawer-subcount" id="drawer-subcount"></span></h2>
+      <button class="icon-btn" id="cart-close-btn" aria-label="إغلاق السلة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- عرض عناصر السلة -->
+    <div class="drawer-view" id="cart-items-view">
+      <div class="shipping-progress" id="shipping-progress">
+        <p id="shipping-msg">أضف منتجات بقيمة 75,000 د.ع للحصول على توصيل مجاني</p>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+
+      <div class="cart-list" id="cart-list"></div>
+
+      <div class="cart-empty" id="cart-empty" hidden>
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+        <p>سلة التسوق فارغة حالياً</p>
+        <button type="button" class="btn btn-outline-dark" id="continue-shopping-btn">تصفح التشكيلة</button>
+      </div>
+
+      <div class="drawer-footer" id="cart-footer" hidden>
+        <form class="promo-row" id="promo-form">
+          <input type="text" id="promo-input" placeholder="كود الخصم (مثال: RUWAQ10)" aria-label="كود الخصم" />
+          <button type="submit" class="btn btn-outline-dark btn-sm">تطبيق</button>
+        </form>
+        <p class="promo-msg" id="promo-msg" hidden></p>
+
+        <div class="summary-rows">
+          <div class="summary-row"><span>المجموع الفرعي</span><span id="subtotal-val">0 د.ع</span></div>
+          <div class="summary-row" id="discount-row" hidden><span>الخصم (10%)</span><span id="discount-val">0 د.ع</span></div>
+          <div class="summary-row"><span>التوصيل</span><span id="shipping-val">5,000 د.ع</span></div>
+          <div class="summary-row summary-total"><span>الإجمالي</span><span id="total-val">0 د.ع</span></div>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-full" id="go-checkout-btn">إتمام الطلب (الدفع عند الاستلام)</button>
+      </div>
+    </div>
+
+    <!-- عرض نموذج إتمام الطلب -->
+    <div class="drawer-view" id="checkout-view" hidden>
+      <div class="checkout-scroll">
+        <button type="button" class="back-link" id="back-to-cart-btn">→ العودة إلى السلة</button>
+        <h3 class="checkout-heading">بيانات التوصيل</h3>
+        <form id="checkout-form" class="checkout-form">
+          <div class="field">
+            <label for="cust-name">الاسم الكامل</label>
+            <input type="text" id="cust-name" required placeholder="مثال: أحمد كريم" />
+          </div>
+          <div class="field">
+            <label for="cust-phone">رقم الهاتف</label>
+            <input type="tel" id="cust-phone" required placeholder="0770 000 0000" dir="ltr" />
+          </div>
+          <div class="field">
+            <label for="cust-city">المحافظة</label>
+            <select id="cust-city" required>
+              <option value="بغداد">بغداد (توصيل 5,000 د.ع)</option>
+              <option value="البصرة">البصرة (توصيل 6,000 د.ع)</option>
+              <option value="أربيل">أربيل (توصيل 6,000 د.ع)</option>
+              <option value="نينوى">نينوى / الموصل (توصيل 6,000 د.ع)</option>
+              <option value="النجف">النجف (توصيل 6,000 د.ع)</option>
+              <option value="كربلاء">كربلاء (توصيل 6,000 د.ع)</option>
+              <option value="السليمانية">السليمانية (توصيل 6,000 د.ع)</option>
+              <option value="بابل">بابل (توصيل 6,000 د.ع)</option>
+              <option value="أخرى">محافظة أخرى (توصيل 6,000 د.ع)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cust-address">المنطقة وأقرب نقطة دالة</label>
+            <textarea id="cust-address" rows="2" required placeholder="مثال: المنصور، شارع 14 رمضان، قرب..."></textarea>
+          </div>
+
+          <div class="checkout-total-box">
+            <span>المبلغ المطلوب عند الاستلام</span>
+            <strong id="checkout-total-val">0 د.ع</strong>
+          </div>
+
+          <p class="demo-note">ملاحظة: هذا طلب تجريبي لعرض تجربة المتجر دون خصم أو إرسال فعلي.</p>
+          <button type="submit" class="btn btn-primary btn-full">تأكيد الطلب</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- عرض تأكيد الطلب -->
+    <div class="drawer-view" id="order-success-view" hidden>
+      <div class="success-box">
+        <div class="success-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>
+        </div>
+        <h3>تم استلام طلبك بنجاح</h3>
+        <p class="order-ref">رقم الطلب: <strong id="order-ref-num"></strong></p>
+        <p class="success-copy" id="order-success-copy"></p>
+        <a id="whatsapp-order-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full">إرسال تفاصيل الطلب عبر واتساب</a>
+        <button type="button" class="btn btn-outline-dark btn-full" id="done-order-btn">العودة للتسوق</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- نافذة دليل المقاسات -->
+  <div class="modal" id="size-guide-modal" role="dialog" aria-modal="true" aria-labelledby="size-guide-title" hidden style="z-index: 80;">
+    <div class="modal-dialog size-guide-dialog">
+      <button class="icon-btn modal-close" id="size-guide-close-btn" aria-label="إغلاق دليل المقاسات">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <h2 class="size-guide-title" id="size-guide-title">دليل المقاسات (بالسنتيمتر)</h2>
+      <p class="size-guide-note">القياسات تقريبية وقد تختلف بمقدار 1–2 سم حسب القصة.</p>
+      <div class="size-table-wrap">
+        <table class="size-table">
+          <thead>
+            <tr>
+              <th>المقاس</th>
+              <th>محيط الصدر</th>
+              <th>عرض الكتف</th>
+              <th>الطول</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>S</strong></td><td>96 – 100</td><td>44</td><td>69</td></tr>
+            <tr><td><strong>M</strong></td><td>101 – 106</td><td>46</td><td>71</td></tr>
+            <tr><td><strong>L</strong></td><td>107 – 112</td><td>48</td><td>73</td></tr>
+            <tr><td><strong>XL</strong></td><td>113 – 118</td><td>50</td><td>75</td></tr>
+            <tr><td><strong>XXL</strong></td><td>119 – 124</td><td>52</td><td>77</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="size-guide-tip">نصيحة: إذا كنت بين مقاسين وتفضل القصة المريحة، اختر المقاس الأكبر.</p>
+    </div>
+  </div>
+
+  <!-- إشعار Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
