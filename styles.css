@@ -1503,12 +1503,3 @@ a {
   color: var(--muted);
 }
 
-.btn-whatsapp {
-  background: #1f6f4a;
-  color: #ffffff;
-}
-
-.btn-whatsapp:hover {
-  background: #195b3c;
-}
-

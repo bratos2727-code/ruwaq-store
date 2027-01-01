@@ -2,8 +2,6 @@
   const FREE_SHIPPING_THRESHOLD = 75000;
   const PROMO_CODE = "RUWAQ10";
   const PROMO_DISCOUNT_RATE = 0.1;
-  // استبدل الرقم برقم واتساب متجرك بصيغة دولية بدون +
-  const STORE_WHATSAPP = "9647700000000";
 
   const CATEGORY_LABELS = {
     all: "جميع القطع",
@@ -704,38 +702,10 @@
     document.getElementById("checkout-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const name = document.getElementById("cust-name").value.trim();
-      const phone = document.getElementById("cust-phone").value.trim();
       const city = document.getElementById("cust-city").value;
-      const address = document.getElementById("cust-address").value.trim();
       const totals = calcTotals();
       const ref = `RWQ-${Math.floor(1000 + Math.random() * 9000)}`;
 
-      const itemsLines = cart
-        .map(
-          (i, idx) =>
-            `${idx + 1}. ${i.title} (${i.color} - ${i.size}) × ${i.qty} = ${formatIQD(i.price * i.qty)}`
-        )
-        .join("\n");
-
-      const waText = [
-        `مرحباً متجر رُواق، أرغب بتأكيد الطلب رقم ${ref}:`,
-        "",
-        itemsLines,
-        "",
-        `المجموع الفرعي: ${formatIQD(totals.subtotal)}`,
-        totals.discount ? `الخصم: -${formatIQD(totals.discount)}` : null,
-        `التوصيل: ${totals.shipping === 0 ? "مجاني" : formatIQD(totals.shipping)}`,
-        `الإجمالي عند الاستلام: ${formatIQD(totals.total)}`,
-        "",
-        `الاسم: ${name}`,
-        `الهاتف: ${phone}`,
-        `العنوان: ${city} - ${address}`,
-      ]
-        .filter(Boolean)
-        .join("\n");
-
-      document.getElementById("whatsapp-order-btn").href =
-        `https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent(waText)}`;
       document.getElementById("order-ref-num").textContent = ref;
       document.getElementById("order-success-copy").textContent =
         `شكراً لك ${name}. سيتم التواصل معك قريباً لتأكيد التوصيل إلى ${city}. المبلغ عند الاستلام: ${formatIQD(totals.total)}.`;
